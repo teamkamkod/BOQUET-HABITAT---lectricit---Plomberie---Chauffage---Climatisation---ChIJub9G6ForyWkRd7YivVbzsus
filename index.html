@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOQUET HABITAT — électricien — Vannes</title>
+<meta name="description" content="BOQUET HABITAT à Vannes : Électricité, Plomberie, Chauffage, Climatisation. Service fiable et réactif. Devis gratuit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans Pro',sans-serif;background:#FFFDF8;color:#232323;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Montserrat',sans-serif;line-height:1.2}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+/* COLORS */
+:root{
+  --primary:#F7B500;
+  --secondary:#2D3A4A;
+  --background:#FFFDF8;
+  --text:#232323;
+  --cta:#FF6F3C;
+  --radius:4px;
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;width:100%;z-index:1000;
+  background:#2D3A4A;
+  box-shadow:0 2px 12px rgba(0,0,0,0.15);
+  transition:background 0.3s;
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 16px;height:64px;
+}
+.nav-logo{
+  font-family:'Montserrat',sans-serif;
+  font-weight:800;font-size:1rem;
+  color:#F7B500;letter-spacing:0.5px;
+  line-height:1.2;
+}
+.nav-logo span{display:block;font-size:0.7rem;color:#fff;font-weight:400;letter-spacing:1px}
+.nav-links{display:none;list-style:none;gap:24px;align-items:center}
+.nav-links a{
+  color:#fff;font-family:'Montserrat',sans-serif;
+  font-size:0.85rem;font-weight:600;
+  transition:color 0.2s;letter-spacing:0.5px;
+}
+.nav-links a:hover{color:#F7B500}
+.nav-cta{
+  background:#FF6F3C;color:#fff!important;
+  padding:8px 16px;border-radius:4px;
+  transition:background 0.2s!important;
+}
+.nav-cta:hover{background:#e55a28!important}
+.hamburger{
+  display:flex;flex-direction:column;gap:5px;cursor:pointer;
+  background:none;border:none;padding:4px;
+}
+.hamburger span{
+  display:block;width:24px;height:2px;
+  background:#fff;border-radius:2px;
+  transition:all 0.3s;
+}
+.hamburger.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{
+  display:none;background:#2D3A4A;
+  padding:16px;
+}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;display:flex;flex-direction:column;gap:0}
+.mobile-menu a{
+  display:block;color:#fff;
+  font-family:'Montserrat',sans-serif;
+  font-size:0.9rem;font-weight:600;
+  padding:12px 8px;border-bottom:1px solid rgba(255,255,255,0.1);
+  transition:color 0.2s;
+}
+.mobile-menu a:hover{color:#F7B500}
+.mobile-menu .nav-cta{
+  margin-top:12px;display:inline-block;
+  padding:10px 20px;
+}
+
+@media(min-width:768px){
+  .hamburger{display:none}
+  .nav-links{display:flex}
+  .mobile-menu{display:none!important}
+  .nav-logo{font-size:1.1rem}
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  background:#2D3A4A;
+  display:flex;align-items:center;
+  padding-top:64px;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;width:100%;
+  display:flex;flex-direction:column;
+  padding:48px 16px;
+  gap:40px;
+}
+.hero-text{flex:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(247,181,0,0.15);
+  border:1px solid rgba(247,181,0,0.4);
+  border-radius:4px;padding:6px 14px;
+  margin-bottom:24px;
+  font-size:0.8rem;font-weight:600;
+  color:#F7B500;letter-spacing:1px;text-transform:uppercase;
+}
+.hero h1{
+  font-size:clamp(1.6rem,5vw,3.8rem);
+  font-weight:800;color:#fff;
+  margin-bottom:20px;line-height:1.15;
+}
+.hero h1 span{color:#F7B500}
+.hero-sub{
+  font-size:clamp(1rem,2vw,1.25rem);
+  color:rgba(255,255,255,0.85);
+  margin-bottom:36px;max-width:520px;
+}
+.hero-buttons{display:flex;flex-direction:column;gap:12px;width:100%}
+.btn-primary{
+  background:#FF6F3C;color:#fff;
+  font-family:'Montserrat',sans-serif;
+  font-weight:700;font-size:1rem;
+  padding:14px 28px;border-radius:4px;
+  border:none;cursor:pointer;
+  text-align:center;display:inline-block;
+  transition:background 0.2s,transform 0.2s;
+  width:100%;
+}
+.btn-primary:hover{background:#e55a28;transform:translateY(-1px)}
+.btn-secondary{
+  background:transparent;color:#fff;
+  font-family:'Montserrat',sans-serif;
+  font-weight:700;font-size:1rem;
+  padding:14px 28px;border-radius:4px;
+  border:2px solid rgba(255,255,255,0.5);
+  cursor:pointer;text-align:center;display:inline-block;
+  transition:border-color 0.2s,color 0.2s;
+  width:100%;
+}
+.btn-secondary:hover{border-color:#F7B500;color:#F7B500}
+.hero-visual{
+  flex:1;display:flex;flex-direction:column;gap:16px;
+}
+.hero-stats{
+  display:flex;gap:12px;
+  flex-wrap:wrap;
+}
+.stat-card{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:4px;padding:16px 20px;
+  flex:1;min-width:100px;text-align:center;
+}
+.stat-card .stat-num{
+  font-family:'Montserrat',sans-serif;
+  font-size:1.8rem;font-weight:800;
+  color:#F7B500;display:block;
+}
+.stat-card .stat-label{
+  font-size:0.78rem;color:rgba(255,255,255,0.7);
+  letter-spacing:0.5px;
+}
+.hero-trust{
+  display:flex;gap:8px;align-items:center;
+  flex-wrap:wrap;
+  margin-top:16px;
+}
+.trust-pill{
+  background:rgba(247,181,0,0.12);
+  border:1px solid rgba(247,181,0,0.3);
+  border-radius:4px;padding:4px 12px;
+  font-size:0.78rem;color:rgba(255,255,255,0.8);
+  font-weight:600;
+}
+
+@media(min-width:768px){
+  .hero-inner{flex-direction:row;align-items:center;padding:64px 24px}
+  .hero-buttons{flex-direction:row;width:auto}
+  .btn-primary,.btn-secondary{width:auto}
+}
+
+/* SECTION BASE */
+section{padding:48px 16px}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-label{
+  font-size:0.75rem;font-weight:700;
+  letter-spacing:2px;text-transform:uppercase;
+  color:#F7B500;margin-bottom:10px;
+}
+.section-title{
+  font-size:clamp(1.4rem,3vw,2.2rem);
+  font-weight:800;color:#2D3A4A;
+  margin-bottom:16px;
+}
+.section-subtitle{
+  font-size:1rem;color:#555;max-width:600px;margin-bottom:48px;
+}
+
+@media(min-width:768px){section{padding:64px 24px}}
+
+/* FADE IN ANIMATION */
+.fade-in{opacity:0;transition:opacity 0.6s ease}
+.fade-in.visible{opacity:1}
+
+/* SERVICES */
+.services{background:#fff}
+.services-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+  margin-top:40px;
+}
+.service-card{
+  background:#FFFDF8;
+  border:1px solid #eee;
+  border-radius:4px;
+  padding:28px 24px;
+  transition:transform 0.2s,box-shadow 0.2s;
+  position:relative;overflow:hidden;
+}
+.service-card::before{
+  content:'';position:absolute;top:0;left:0;
+  width:4px;height:100%;background:#F7B500;
+}
+.service-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.1)}
+.service-icon{
+  font-size:2rem;margin-bottom:14px;display:block;
+}
+.service-card h3{
+  font-size:1.05rem;font-weight:700;
+  color:#2D3A4A;margin-bottom:8px;
+}
+.service-card p{font-size:0.9rem;color:#555}
+
+@media(min-width:600px){.services-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.services-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ZONE INTERVENTION */
+.zone{background:#2D3A4A}
+.zone .section-title{color:#fff}
+.zone .section-subtitle{color:rgba(255,255,255,0.7)}
+.zone-grid{
+  display:grid;grid-template-columns:1fr;
+  gap:32px;margin-top:40px;
+}
+.zone-map{
+  border-radius:4px;overflow:hidden;
+  border:3px solid rgba(247,181,0,0.3);
+  height:300px;
+}
+.zone-map iframe{width:100%;height:100%;border:none}
+.zone-info{color:#fff}
+.zone-info h3{
+  font-family:'Montserrat',sans-serif;
+  font-size:1.1rem;font-weight:700;
+  color:#F7B500;margin-bottom:16px;
+}
+.zone-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.zone-tag{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:4px;padding:6px 14px;
+  font-size:0.85rem;color:#fff;
+}
+.hours-table{width:100%;border-collapse:collapse}
+.hours-table tr{border-bottom:1px solid rgba(255,255,255,0.1)}
+.hours-table td{padding:8px 0;font-size:0.88rem}
+.hours-table td:first-child{color:rgba(255,255,255,0.7);width:120px}
+.hours-table td:last-child{color:#F7B500;font-weight:600;text-align:right}
+.hours-closed{color:#ff6b6b!important}
+.contact-block{margin-top:24px}
+.contact-block a{
+  display:flex;align-items:center;gap:10px;
+  color:#fff;font-size:1rem;font-weight:600;
+  font-family:'Montserrat',sans-serif;
+  margin-bottom:12px;transition:color 0.2s;
+}
+.contact-block a:hover{color:#F7B500}
+.contact-block .icon{font-size:1.2rem}
+
+@media(min-width:768px){.zone-grid{grid-template-columns:1fr 1fr}}
+
+/* AVIS CLIENTS */
+.avis{background:#FFFDF8}
+.reviews-grid{
+  display:grid;grid-template-columns:1fr;
+  gap:20px;margin-top:40px;
+}
+.review-card{
+  background:#fff;border:1px solid #eee;
+  border-radius:4px;padding:24px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+  transition:transform 0.2s;
+}
+.review-card:hover{transform:translateY(-2px)}
+.stars{color:#F7B500;font-size:1.1rem;margin-bottom:10px}
+.review-text{
+  font-size:0.92rem;color:#444;
+  line-height:1.6;margin-bottom:16px;
+  font-style:italic;
+}
+.review-author{
+  font-weight:700;font-family:'Montserrat',sans-serif;
+  font-size:0.85rem;color:#2D3A4A;
+}
+.overall-rating{
+  display:flex;align-items:center;gap:16px;
+  background:#fff;border:1px solid #eee;
+  border-radius:4px;padding:20px 24px;
+  margin-bottom:32px;
+  flex-wrap:wrap;gap:12px;
+}
+.rating-number{
+  font-size:3rem;font-weight:800;
+  font-family:'Montserrat',sans-serif;
+  color:#2D3A4A;line-height:1;
+}
+.rating-detail{display:flex;flex-direction:column;gap:4px}
+.rating-stars{color:#F7B500;font-size:1.4rem}
+.rating-count{font-size:0.85rem;color:#777}
+
+@media(min-width:768px){.reviews-grid{grid-template-columns:1fr 1fr}}
+
+/* PRESENTATION / ABOUT */
+.about{background:#fff}
+.about-grid{
+  display:grid;grid-template-columns:1fr;
+  gap:40px;align-items:center;
+  margin-top:40px;
+}
+.about-text p{
+  font-size:0.97rem;color:#444;
+  line-height:1.75;margin-bottom:16px;
+}
+.about-features{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.about-feature{
+  display:flex;align-items:flex-start;gap:12px;
+}
+.feature-icon{
+  width:36px;height:36px;
+  background:#F7B500;border-radius:4px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;margin-top:2px;
+}
+.feature-text strong{
+  display:block;font-family:'Montserrat',sans-serif;
+  font-size:0.9rem;color:#2D3A4A;margin-bottom:2px;
+}
+.feature-text span{font-size:0.85rem;color:#666}
+.about-card{
+  background:#2D3A4A;border-radius:4px;
+  padding:32px 28px;
+}
+.about-card h3{
+  font-size:1.2rem;color:#F7B500;
+  margin-bottom:20px;font-weight:700;
+}
+.about-card .info-row{
+  display:flex;gap:12px;margin-bottom:16px;
+  align-items:flex-start;
+}
+.about-card .info-icon{color:#F7B500;font-size:1.1rem;margin-top:2px;flex-shrink:0}
+.about-card .info-text{color:rgba(255,255,255,0.85);font-size:0.9rem}
+.about-card .info-text strong{color:#fff;display:block;margin-bottom:2px}
+.lgbt-badge{
+  margin-top:24px;
+  background:rgba(247,181,0,0.1);
+  border:1px solid rgba(247,181,0,0.3);
+  border-radius:4px;padding:12px 16px;
+  display:flex;align-items:center;gap:10px;
+  font-size:0.85rem;color:rgba(255,255,255,0.85);
+}
+
+@media(min-width:768px){.about-grid{grid-template-columns:1fr 1fr}}
+
+/* CONTACT */
+.contact{background:#2D3A4A}
+.contact .section-title{color:#fff}
+.contact .section-subtitle{color:rgba(255,255,255,0.7)}
+.contact-grid{
+  display:grid;grid-template-columns:1fr;
+  gap:40px;margin-top:40px;
+}
+.contact-form-wrap{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:4px;padding:32px 24px;
+}
+.form-group{margin-bottom:20px}
+.form-group label{
+  display:block;font-family:'Montserrat',sans-serif;
+  font-size:0.82rem;font-weight:700;
+  color:rgba(255,255,255,0.8);
+  margin-bottom:6px;letter-spacing:0.5px;
+  text-transform:uppercase;
+}
+.form-group input,
+.form-group textarea,
+.form-group select{
+  width:100%;padding:12px 14px;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:4px;color:#fff;
+  font-family:'Source Sans Pro',sans-serif;
+  font-size:0.95rem;
+  transition:border-color 0.2s;
+  -webkit-appearance:none;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder{color:rgba(255,255,255,0.4)}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+  outline:none;border-color:#F7B500;
+}
+.form-group textarea{resize:vertical;min-height:130px}
+.btn-submit{
+  background:#FF6F3C;color:#fff;
+  font-family:'Montserrat',sans-serif;
+  font-weight:700;font-size:1rem;
+  padding:14px 28px;border-radius:4px;
+  border:none;cursor:pointer;
+  width:100%;transition:background 0.2s,transform 0.2s;
+}
+.btn-submit:hover{background:#e55a28;transform:translateY(-1px)}
+.contact-direct{
+  display:flex;flex-direction:column;gap:20px;
+}
+.direct-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:4px;padding:24px;
+}
+.direct-card h3{
+  font-size:0.8rem;font-weight:700;
+  letter-spacing:2px;text-transform:uppercase;
+  color:#F7B500;margin-bottom:12px;
+}
+.direct-card a{
+  font-size:1.2rem;font-weight:700;
+  color:#fff;font-family:'Montserrat',sans-serif;
+  display:block;transition:color 0.2s;
+}
+.direct-card a:hover{color:#F7B500}
+.direct-card p{font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:4px}
+.urgency-banner{
+  background:rgba(255,111,60,0.15);
+  border:1px solid rgba(255,111,60,0.4);
+  border-radius:4px;padding:16px 20px;
+  display:flex;align-items:center;gap:12px;
+}
+.urgency-banner .urg-icon{font-size:1.5rem}
+.urgency-banner p{font-size:0.88rem;color:rgba(255,255,255,0.85)}
+.urgency-banner strong{color:#FF6F3C;display:block;font-family:'Montserrat',sans-serif}
+
+@media(min-width:768px){.contact-grid{grid-template-columns:1fr 1fr}}
+
+/* FOOTER */
+footer{
+  background:#1a2430;
+  padding:40px 16px;
+  color:rgba(255,255,255,0.7);
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1fr;
+  gap:32px;
+}
+.footer-brand .logo-text{
+  font-family:'Montserrat',sans-serif;
+  font-size:1.2rem;font-weight:800;color:#F7B500;
+  margin-bottom:8px;
+}
+.footer-brand p{font-size:0.85rem;line-height:1.6;max-width:300px}
+.footer-info h4{
+  font-family:'Montserrat',sans-serif;
+  font-size:0.8rem;font-weight:700;
+  letter-spacing:1.5px;text-transform:uppercase;
+  color:#F7B500;margin-bottom:14px;
+}
+.footer-info p,.footer-info a{
+  font-size:0.88rem;color:rgba(255,255,255,0.7);
+  margin-bottom:6px;display:block;
+  transition:color 0.2s;
+}
+.footer-info a:hover{color:#F7B500}
+.rating-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(247,181,0,0.1);
+  border:1px solid rgba(247,181,0,0.3);
+  border-radius:4px;padding:10px 16px;
+  margin-top:12px;
+}
+.badge-stars{color:#F7B500;font-size:1rem}
+.badge-info{font-size:0.8rem;color:rgba(255,255,255,0.7)}
+.badge-info strong{color:#fff;font-family:'Montserrat',sans-serif}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.1);
+  margin-top:32px;padding-top:20px;
+  text-align:center;font-size:0.8rem;
+  color:rgba(255,255,255,0.4);
+}
+
+@media(min-width:768px){
+  .footer-inner{grid-template-columns:repeat(3,1fr)}
+}
+
+/* SCROLL TO TOP */
+.scroll-top{
+  position:fixed;bottom:24px;right:24px;
+  width:44px;height:44px;
+  background:#FF6F3C;color:#fff;
+  border:none;border-radius:4px;cursor:pointer;
+  font-size:1.2rem;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+  opacity:0;pointer-events:none;
+  transition:opacity 0.3s,transform 0.2s;
+  z-index:999;
+}
+.scroll-top.visible{opacity:1;pointer-events:all}
+.scroll-top:hover{transform:translateY(-2px)}
+
+/* DIVIDER */
+.section-divider{
+  width:60px;height:4px;background:#F7B500;
+  border-radius:2px;margin-bottom:40px;
+}
+.section-divider.white{background:#fff}
+
+/* SUCCESS MESSAGE */
+.form-success{
+  display:none;
+  background:rgba(39,174,96,0.15);
+  border:1px solid rgba(39,174,96,0.4);
+  border-radius:4px;padding:16px 20px;
+  color:#2ecc71;font-weight:600;
+  margin-top:16px;text-align:center;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      BOQUET HABITAT
+      <span>Électricité · Plomberie · Chauffage · Clim</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#zone-intervention">Zone</a></li>
+      <li><a href="#avis-clients">Avis</a></li>
+      <li><a href="#presentation">À propos</a></li>
+      <li><a href="#contact-rapide" class="nav-cta">Devis gratuit</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#zone-intervention" class="mobile-link">Zone d'intervention</a></li>
+      <li><a href="#avis-clients" class="mobile-link">Avis clients</a></li>
+      <li><a href="#presentation" class="mobile-link">À propos</a></li>
+      <li><a href="#contact-rapide" class="mobile-link nav-cta">Demander un devis</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-text fade-in">
+      <div class="hero-badge">⚡ Vannes &amp; Morbihan</div>
+      <h1>Électricité, Plomberie,<br><span>Chauffage, Climatisation</span></h1>
+      <p class="hero-sub">Service professionnel à Vannes et Morbihan. Disponible 24/7 pour vos urgences.</p>
+      <div class="hero-buttons">
+        <a href="#contact-rapide" class="btn-primary">Demander un devis</a>
+        <a href="#services" class="btn-secondary">En savoir plus</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-pill">✓ Devis gratuit</div>
+        <div class="trust-pill">✓ Réactif 24/7</div>
+        <div class="trust-pill">✓ FR &amp; EN</div>
+        <div class="trust-pill">✓ Certifié</div>
+      </div>
+    </div>
+    <div class="hero-visual fade-in">
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">Note Google</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">11+</span>
+          <span class="stat-label">Avis clients</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Urgences</span>
+        </div>
+      </div>
+      <div class="service-highlights" style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
+        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:4px;padding:14px 18px;display:flex;align-items:center;gap:14px;">
+          <span style="font-size:1.5rem;">⚡</span>
+          <div><strong style="color:#F7B500;font-family:'Montserrat',sans-serif;font-size:0.9rem;display:block;">Électricité</strong><span style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Dépannage · Installation · Mise aux normes</span></div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:4px;padding:14px 18px;display:flex;align-items:center;gap:14px;">
+          <span style="font-size:1.5rem;">🔧</span>
+          <div><strong style="color:#F7B500;font-family:'Montserrat',sans-serif;font-size:0.9rem;display:block;">Plomberie &amp; Chauffage</strong><span style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Installation · Entretien · Réparation</span></div>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:4px;padding:14px 18px;display:flex;align-items:center;gap:14px;">
+          <span style="font-size:1.5rem;">❄️</span>
+          <div><strong style="color:#F7B500;font-family:'Montserrat',sans-serif;font-size:0.9rem;display:block;">Climatisation &amp; Domotique</strong><span style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Solutions modernes et économiques</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="fade-in">
+      <div class="section-label">Ce que nous faisons</div>
+      <h2 class="section-title">Nos Services</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <span class="service-icon">⚡</span>
+        <h3>Dépannage électrique</h3>
+        <p>Intervention rapide pour toutes vos urgences électriques.</p>
+      </div>
+      <div class="service-card fade-in">
+        <span class="service-icon">🔌</span>
+        <h3>Installation électrique</h3>
+        <p>Mise en place de systèmes électriques modernes et sécurisés.</p>
+      </div>
+      <div class="service-card fade-in">
+        <span class="service-icon">📋</span>
+        <h3>Mise aux normes</h3>
+        <p>Assurez-vous que vos installations respectent les normes en vigueur.</p>
+      </div>
+      <div class="service-card fade-in">
+        <span class="service-icon">🏠</span>
+        <h3>Domotique</h3>
+        <p>Optimisez votre confort avec des solutions domotiques innovantes.</p>
+      </div>
+    </div>
+    <div style="margin-top:32px;display:grid;grid-template-columns:1fr;gap:20px;" id="extra-services">
+      <div class="service-card fade-in" style="display:flex;align-items:flex-start;gap:16px;">
+        <span style="font-size:2rem;flex-shrink:0;">🚿</span>
+        <div>
+          <h3>Plomberie</h3>
+          <p>Installation, réparation et entretien de vos équipements sanitaires et réseaux de plomberie.</p>
+        </div>
+      </div>
+      <div class="service-card fade-in" style="display:flex;align-items:flex-start;gap:16px;">
+        <span style="font-size:2rem;flex-shrink:0;">🔥</span>
+        <div>
+          <h3>Chauffage</h3>
+          <p>Installation et entretien de chaudières, pompes à chaleur et systèmes de chauffage central.</p>
+        </div>
+      </div>
+      <div class="service-card fade-in" style="display:flex;align-items:flex-start;gap:16px;">
+        <span style="font-size:2rem;flex-shrink:0;">❄️</span>
+        <div>
+          <h3>Climatisation</h3>
+          <p>Pose et maintenance de systèmes de climatisation pour particuliers et professionnels.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONE INTERVENTION -->
+<section class="zone" id="zone-intervention">
+  <div class="section-inner">
+    <div class="fade-in">
+      <div class="section-label" style="color:#F7B500;">Zone couverte</div>
+      <h2 class="section-title">Zone d'Intervention</h2>
+      <div class="section-divider white"></div>
+      <p class="section-subtitle">Basés à Vannes, nous intervenons dans tout le Morbihan et ses environs.</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone-map fade-in">
+        <iframe
+          src="https://maps.google.com/maps?q=47.637594799999995,-2.7792569&z=16&output=embed"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="BOQUET HABITAT - Localisation Vannes">
+        </iframe>
+      </div>
+      <div class="zone-info fade-in">
+        <h3>📍 Villes et secteurs desservis</h3>
+        <div class="zone-tags">
+          <span class="zone-tag">Vannes</span>
+          <span class="zone-tag">Lorient</span>
+          <span class="zone-tag">Auray</span>
+          <span class="zone-tag">Pontivy</span>
+          <span class="zone-tag">Ploërmel</span>
+          <span class="zone-tag">Questembert</span>
+          <span class="zone-tag">Muzillac</span>
+          <span class="zone-tag">Elven</span>
+          <span class="zone-tag">Morbihan</span>
+        </div>
+        <h3>🕐 Horaires d'ouverture</h3>
+        <table class="hours-table">
+          <tr><td>Lundi</td><td>Open 24 hours</td></tr>
+          <tr><td>Mardi</td><td>Open 24 hours</td></tr>
+          <tr><td>Mercredi</td><td>Open 24 hours</td></tr>
+          <tr><td>Jeudi</td><td>Open 24 hours</td></tr>
+          <tr><td>Vendredi</td><td>Open 24 hours</td></tr>
+          <tr><td>Samedi</td><td>Open 24 hours</td></tr>
+          <tr><td>Dimanche</td><td class="hours-closed">Fermé</td></tr>
+        </table>
+        <div class="contact-block" style="margin-top:24px;">
+          <a href="tel:+33788510547">
+            <span class="icon">📞</span>+33 7 88 51 05 47
+          </a>
+          <a href="https://maps.google.com/?q=32+Rue+Ty+Coët+56000+Vannes+France" target="_blank" rel="noopener">
+            <span class="icon">📍</span>32 Rue Ty Coët, 56000 Vannes
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS CLIENTS -->
+<section class="avis" id="avis-clients">
+  <div class="section-inner">
+    <div class="fade-in">
+      <div class="section-label">Ce que disent nos clients</div>
+      <h2 class="section-title">Avis Clients</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="overall-rating fade-in">
+      <div class="rating-number">5.0</div>
+      <div class="rating-detail">
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-count">11 avis Google vérifiés</div>
+        <a href="https://search.google.com/local/reviews?placeid=ChIJub9G6ForyWkRd7YivVbzsus" target="_blank" rel="noopener" style="font-size:0.8rem;color:#FF6F3C;font-weight:600;margin-top:4px;display:inline-block;">Voir tous les avis →</a>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Mr Boquet très agréable,ponctuel . Devis en ligne très détaillé . Enfin le plus important travaux impeccablement effectués . Je conserve son contact pour d'éventuelles interventions."</p>
+        <div class="review-author">Guy Baylet</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Prestation parfaite artisan à l'écoute Ponctualité et tarif correct Nous recommandons."</p>
+        <div class="review-author">Andre Blachon</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px;" class="fade-in">
+      <a href="https://search.google.com/local/reviews?placeid=ChIJub9G6ForyWkRd7YivVbzsus" target="_blank" rel="noopener" class="btn-primary" style="display:inline-block;width:auto;">
+        Voir les 11 avis Google
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRESENTATION / ABOUT -->
+<section class="about" id="presentation">
+  <div class="section-inner">
+    <div class="fade-in">
+      <div class="section-label">Qui sommes-nous</div>
+      <h2 class="section-title">À propos de BOQUET HABITAT</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <p>Chez BOQUET HABITAT, nous sommes fiers d'offrir un service professionnel et fiable dans les domaines de l'électricité, de la plomberie, du chauffage et de la climatisation.</p>
+        <p>Situés à Vannes, nous sommes un espace sûr et accueillant pour tous, y compris la communauté LGBTQ+. Notre équipe est prête à vous assister en français et en anglais pour répondre à tous vos besoins.</p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="feature-icon">⚡</div>
+            <div class="feature-text">
+              <strong>Expertise multi-domaines</strong>
+              <span>Électricité, plomberie, chauffage et climatisation en un seul interlocuteur.</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">🌍</div>
+            <div class="feature-text">
+              <strong>Service bilingue</strong>
+              <span>Nous intervenons en français et en anglais pour tous nos clients.</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">🕐</div>
+            <div class="feature-text">
+              <strong>Disponibilité 24/7</strong>
+              <span>Intervention rapide pour vos urgences du lundi au samedi.</span>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon">💶</div>
+            <div class="feature-text">
+              <strong>Devis gratuit et détaillé</strong>
+              <span>Transparence totale sur les tarifs, sans mauvaise surprise.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-card fade-in">
+        <h3>📋 Informations pratiques</h3>
+        <div class="info-row">
+          <span class="info-icon">📍</span>
+          <div class="info-text">
+            <strong>Adresse</strong>
+            32 Rue Ty Coët<br>56000 Vannes, France
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-icon">📞</span>
+          <div class="info-text">
+            <strong>Téléphone</strong>
+            <a href="tel:+33788510547" style="color:#F7B500;font-weight:600;">+33 7 88 51 05 47</a>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-icon">🌐</span>
+          <div class="info-text">
+            <strong>Langues</strong>
+            Français &amp; English
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-icon">⭐</span>
+          <div class="info-text">
+            <strong>Note Google</strong>
+            5/5 — 11 avis vérifiés
+          </div>
+        </div>
+        <div class="lgbt-badge">
+          <span style="font-size:1.2rem;">🏳️‍🌈</span>
+          <span>Espace sûr et accueillant pour tous, y compris la communauté LGBTQ+.</span>
+        </div>
+        <a href="#contact-rapide" class="btn-primary" style="margin-top:24px;display:block;text-align:center;">Demander un devis gratuit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT RAPIDE -->
+<section class="contact" id="contact-rapide">
+  <div class="section-inner">
+    <div class="fade-in">
+      <div class="section-label" style="color:#F7B500;">Contactez-nous</div>
+      <h2 class="section-title">Demandez un Devis Gratuit</h2>
+      <div class="section-divider white"></div>
+      <p class="section-subtitle">Pour toute demande, veuillez nous appeler ou remplir notre formulaire en ligne.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-wrap fade-in">
+        <form action="#" method="post" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nom complet *</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Adresse email *</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+33 6 00 00 00 00">
+          </div>
+          <div class="form-group">
+            <label for="service">Type de service</label>
+            <select id="service" name="service">
+              <option value="">Sélectionnez un service</option>
+              <option value="electricite">Électricité</option>
+              <option value="plomberie">Plomberie</option>
+              <option value="chauffage">Chauffage</option>
+              <option value="climatisation">Climatisation</option>
+              <option value="domotique">Domotique</option>
+              <option value="urgence">Urgence</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre projet ou problème..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Envoyer ma demande</button>
+          <div class="form-success" id="formSuccess">✓ Votre message a été envoyé ! Nous vous répondrons sous 24h.</div>
+        </form>
+      </div>
+      <div class="contact-direct fade-in">
+        <div class="urgency-banner">
+          <span class="urg-icon">🚨</span>
+          <p><strong>Urgence ? Appelez maintenant !</strong>Disponible 24h/24 du lundi au samedi pour toutes vos urgences.</p>
+        </div>
+        <div class="direct-card">
+          <h3>📞 Téléphone</h3>
+          <a href="tel:+33788510547">+33 7 88 51 05 47</a>
+          <p>Réponse rapide · Lun–Sam · 24/7</p>
+        </div>
+        <div class="direct-card">
+          <h3>📍 Adresse</h3>
+          <a href="https://maps.google.com/?q=32+Rue+Ty+Coët+56000+Vannes+France" target="_blank" rel="noopener">
+            32 Rue Ty Coët<br>56000 Vannes, France
+          </a>
+          <p>Voir sur Google Maps →</p>
+        </div>
+        <div class="direct-card">
+          <h3>🕐 Horaires</h3>
+          <p style="color:rgba(255,255,255,0.85);font-size:0.92rem;">Lundi – Samedi : <strong style="color:#F7B500;">24h/24</strong></p>
+          <p style="color:rgba(255,255,255,0.85);font-size:0.92rem;margin-top:4px;">Dimanche : <strong style="color:#ff6b6b;">Fermé</strong></p>
+        </div>
+        <div class="direct-card" style="text-align:center;">
+          <h3>⭐ Avis Google</h3>
+          <div style="font-size:1.8rem;font-weight:800;color:#F7B500;font-family:'Montserrat',sans-serif;">5.0 / 5</div>
+          <div style="color:#F7B500;font-size:1.2rem;margin:6px 0;">★★★★★</div>
+          <p>11 avis clients vérifiés</p>
+          <a href="https://search.google.com/local/reviews?placeid=ChIJub9G6ForyWkRd7YivVbzsus" target="_blank" rel="noopener" style="color:#FF6F3C;font-size:0.85rem;font-weight:600;">Laisser un avis →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo-text">BOQUET HABITAT</div>
+      <p>Électricité · Plomberie · Chauffage · Climatisation<br>Service professionnel à Vannes et dans le Morbihan.</p>
+      <div class="rating-badge">
+        <div>
+          <div class="badge-stars">★★★★★</div>
+          <div class="badge-info"><strong>5.0</strong> / 5 — 11 avis</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-info">
+      <h4>Contact</h4>
+      <a href="tel:+33788510547">📞 +33 7 88 51 05 47</a>
+      <a href="https://maps.google.com/?q=32+Rue+Ty+Coët+56000+Vannes+France" target="_blank" rel="noopener">📍 32 Rue Ty Coët, 56000 Vannes</a>
+      <p style="margin-top:8px;font-size:0.82rem;color:rgba(255,255,255,0.45);">🌐 Français &amp; English spoken</p>
+      <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);">🏳️‍🌈 Espace accueillant pour tous</p>
+    </div>
+    <div class="footer-info">
+      <h4>Horaires</h4>
+      <p>Lundi : Open 24 hours</p>
+      <p>Mardi : Open 24 hours</p>
+      <p>Mercredi : Open 24 hours</p>
+      <p>Jeudi : Open 24 hours</p>
+      <p>Vendredi : Open 24 hours</p>
+      <p>Samedi : Open 24 hours</p>
+      <p style="color:#ff6b6b;">Dimanche : Fermé</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 BOQUET HABITAT — Tous droits réservés · Vannes, Morbihan (56)</p>
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" aria-label="Retour en haut">↑</button>
+
+<script>
+// HAMBURGER MENU
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+});
+document.querySelectorAll('.mobile-link').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+// SCROLL TO TOP
+const scrollTopBtn = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 400) {
+    scrollTopBtn.classList.add('visible');
+  } else {
+    scrollTopBtn.classList.remove('visible');
+  }
+});
+scrollTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// FADE IN ON SCROLL
+const fadeEls = document.querySelectorAll('.fade-in');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+fadeEls.forEach(el => observer.observe(el));
+
+// FORM SUBMIT
+const form = document.getElementById('contactForm');
+const formSuccess = document.getElementById('formSuccess');
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const btn = form.querySelector('.btn-submit');
+  btn.textContent = 'Envoi en cours...';
+  btn.disabled = true;
+  setTimeout(() => {
+    formSuccess.style.display = 'block';
+    btn.textContent = '✓ Message envoyé';
+    btn.style.background = '#27ae60';
+    form.reset();
+  }, 1200);
+});
+
+// EXTRA SERVICES RESPONSIVE
+const extraServices = document.getElementById('extra-services');
+function updateExtraServices() {
+  if (window.innerWidth >= 768) {
+    extraServices.style.gridTemplateColumns = 'repeat(3, 1fr)';
+  } else {
+    extraServices.style.gridTemplateColumns = '1fr';
+  }
+}
+updateExtraServices();
+window.addEventListener('resize', updateExtraServices);
+</script>
+</body>
+</html>
